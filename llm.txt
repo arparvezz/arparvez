@@ -24,16 +24,10 @@ I describe my current direction as **organic marketing + web development**: comb
 - **Shopify theme development:** Customizing Shopify themes and developing storefront sections and features with Liquid, JavaScript, JSON, and CSS.
 - **SEO and organic marketing:** Improving technical foundations, site structure, content relevance, and organic search visibility.
 - **Agentic and AI-assisted coding:** Using AI coding tools and agentic workflows to explore solutions, accelerate implementation, debug issues, and support website-building tasks — with human review and testing.
+- **WordPress security optimization:** Security audits, hardening configurations, safe updates of core, themes and plugins, and protection against re-infection.
+- **WordPress malware removal:** Scanning and removing malicious code, backdoors and spam injections, restoring clean files, and helping remove Google security warnings.
+- **Website speed optimization:** Core Web Vitals audits and fixes for heavy themes and plugins, unoptimized images, render-blocking CSS/JavaScript, caching (WP Rocket, LiteSpeed Cache) and hosting configuration.
 - **Website performance and support:** Troubleshooting WordPress issues, optimizing websites, maintaining functionality, and improving the overall user experience.
-
-## Services
-
-- **WordPress Security Optimization:** Security audits, hardening configurations, safe updates of core, themes and plugins, and protection against re-infection.
-- **WordPress Malware Removal:** Scanning and removing malicious code, backdoors and spam injections, restoring clean files, and helping remove Google security warnings.
-- **Website Speed Optimization:** Core Web Vitals audits and fixes for heavy themes and plugins, unoptimized images, render-blocking CSS/JavaScript, caching (WP Rocket, LiteSpeed Cache) and hosting configuration.
-- **WordPress Development:** Business websites, WooCommerce stores, landing pages and multilingual sites.
-- **Shopify Theme Development:** Custom storefronts, sections and Figma-to-Shopify builds.
-- **SEO and Organic Marketing:** Technical SEO, on-page SEO, ecommerce SEO, AEO and GEO.
 
 ## WordPress Development
 
