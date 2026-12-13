@@ -10,4 +10,10 @@
       <image:title>Ar Parvez — WordPress &amp; Shopify Developer and SEO Expert</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://arparvez.vercel.app/llm/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

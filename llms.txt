@@ -1,0 +1,246 @@
+# Ar Parvez
+
+> Ar Parvez is a web developer and organic-growth-focused digital professional based in Dhaka, Bangladesh, with 6+ years of experience across WordPress development, Shopify theme development, technical SEO, and AI-assisted / agentic coding.
+
+- Website: https://arparvez.vercel.app/
+- Human-readable version of this file: https://arparvez.vercel.app/llm/
+- GitHub: https://github.com/arparvezz
+- LinkedIn: https://www.linkedin.com/in/arparvez/
+- Email: arparvez.dev@gmail.com
+
+## Professional Overview
+
+I'm **Ar Parvez**, a web developer and organic-growth-focused digital professional based in **Dhaka, Bangladesh**, with **6+ years of experience** across website development, ecommerce implementation, search engine optimization, and digital projects.
+
+My work sits at the intersection of **WordPress development, Shopify theme development, technical SEO, and AI-assisted / agentic coding**. I build, customize, improve, and maintain websites while keeping usability, performance, search visibility, and business goals in mind.
+
+I have worked with agencies, businesses, and clients on a range of projects — from custom Shopify storefronts and WordPress business websites to ecommerce stores, multilingual websites, and SEO-focused implementations. My experience includes hands-on development, troubleshooting, website support, and collaborating with design and marketing requirements.
+
+I describe my current direction as **organic marketing + web development**: combining practical development skills with SEO, content structure, technical improvements, and emerging AI-driven workflows.
+
+## Core Professional Focus
+
+- **WordPress development:** Building and customizing business websites, ecommerce stores, landing pages, and content-driven websites.
+- **Shopify theme development:** Customizing Shopify themes and developing storefront sections and features with Liquid, JavaScript, JSON, and CSS.
+- **SEO and organic marketing:** Improving technical foundations, site structure, content relevance, and organic search visibility.
+- **Agentic and AI-assisted coding:** Using AI coding tools and agentic workflows to explore solutions, accelerate implementation, debug issues, and support website-building tasks — with human review and testing.
+- **Website performance and support:** Troubleshooting WordPress issues, optimizing websites, maintaining functionality, and improving the overall user experience.
+
+## WordPress Development
+
+WordPress is one of my main development specialties. I have around **5 years of hands-on WordPress website-building experience**, working with different themes, page builders, plugins, and project requirements.
+
+### What I Work With
+
+- WordPress website development and customization
+- Elementor and Elementor Pro
+- WooCommerce store setup and customization
+- Theme customization and child-theme workflows
+- Custom page layouts and reusable sections
+- WordPress menus, widgets, templates, and theme configuration
+- Advanced Custom Fields (ACF) and custom post type implementations
+- WordPress multilingual setups with WPML
+- Plugin configuration, compatibility checks, and troubleshooting
+- Website migration, hosting, domain, SSL, and deployment support
+- WordPress maintenance, security hardening, and malware-removal workflows
+- Performance optimization and technical troubleshooting
+
+### Themes and Builders
+
+I have worked with or customized tools and themes including: Elementor / Elementor Pro, Astra, OceanWP, Kadence, WoodMart, Martfury, WooCommerce, WPML, and ACF.
+
+I have also worked with Elementor-based implementations that involve custom layouts, dynamic content, ecommerce features, and third-party integrations.
+
+### WordPress Support, Security, and Performance
+
+- Diagnosing plugin and theme conflicts
+- Resolving layout and responsive issues
+- Troubleshooting Elementor editor and frontend problems
+- Investigating JavaScript loading and optimization conflicts
+- Working with caching and performance tools such as WP Rocket and LiteSpeed Cache
+- Reviewing website security and hardening configurations
+- Malware-removal and cleanup workflows
+- Supporting hosting, DNS, SSL, migration, and deployment tasks
+
+I have completed a **WordPress Malware Removal & Security Masterclass** and have a strong interest in developing further as a WordPress developer and WordPress support engineer.
+
+## Shopify Theme Development
+
+I have around **2 years of Shopify development experience**, including theme customization, custom storefront work, and client-facing ecommerce implementation.
+
+### Shopify Skills
+
+- Shopify theme customization
+- Shopify Liquid
+- JavaScript
+- HTML and CSS
+- JSON templates and section configuration
+- Custom Shopify sections and reusable theme components
+- Figma-to-Shopify theme implementation
+- Responsive storefront development
+- Shopify app and page-builder integrations
+- Ecommerce layout and user-experience improvements
+
+### Shopify Ecosystem
+
+I have worked with Dawn and other popular Shopify themes, and page-building tools including PageFly, GemPages, Shogun, and EComposer. My work has included building custom Shopify websites and sections, adapting themes to client designs, and implementing storefront requirements.
+
+## SEO and Organic Marketing
+
+My professional focus has expanded to include **SEO, organic marketing, and search visibility**. I approach SEO as a combination of technical website quality, content relevance, information architecture, and user-focused optimization.
+
+I am particularly interested in how search is evolving beyond traditional rankings — including AI Overviews, answer engines, generative search, and the visibility of websites across AI-powered discovery platforms.
+
+### SEO Areas of Focus
+
+Technical SEO; On-page SEO; Website structure and internal linking; Keyword research and keyword mapping; Search intent and content optimization; Semantic SEO and entity-oriented content; Local SEO; E-E-A-T principles; Core Web Vitals and performance considerations; Indexing and crawlability; SEO audits and issue identification; Ecommerce SEO; WordPress SEO implementation; Content structure for search engines and users.
+
+### AEO, GEO, and AI Search
+
+I am actively exploring the changing search landscape and how websites can become more discoverable in AI-driven experiences. Areas I study and work toward include:
+
+- Answer Engine Optimization (AEO)
+- Generative Engine Optimization (GEO)
+- AI search visibility
+- Google AI Overviews
+- Brand and entity visibility
+- Content that is clear, useful, structured, and easy to reference
+- Building a credible online presence through useful content and relevant platforms
+
+I use research and SEO tools such as **Ahrefs, Semrush, and Surfer** as part of my learning and optimization workflow. My goal is to connect SEO strategy with real implementation — not just identify issues in an audit, but also understand how to fix them on the website.
+
+## Agentic Coding and AI-Assisted Development
+
+I am incorporating **AI-assisted development and agentic coding** into my workflow. I see AI tools as development collaborators that can help with research, planning, implementation, debugging, refactoring, and repetitive tasks.
+
+My interest is not limited to generating code from prompts. I am interested in using agentic workflows to work through multi-step development tasks, understand existing codebases, investigate problems, and build practical website features more efficiently.
+
+### How I Use and Explore AI in Development
+
+- Breaking larger development tasks into manageable steps
+- Exploring implementation approaches before coding
+- Generating and refining HTML, CSS, JavaScript, PHP, and Liquid
+- Debugging errors and investigating unexpected behavior
+- Understanding unfamiliar code and existing projects
+- Improving or refactoring existing implementations
+- Prototyping website sections and UI ideas
+- Supporting WordPress and Shopify development workflows
+- Reviewing AI-generated output before using it in production
+
+I treat AI-generated code as a starting point that still needs to be understood, checked, tested, and adapted to the project. My goal is to combine development fundamentals with AI-powered productivity rather than rely blindly on generated output.
+
+## Programming and Technical Skills
+
+| Area | Technologies / Skills |
+| --- | --- |
+| Frontend | HTML, CSS, JavaScript |
+| Shopify | Liquid, JSON templates, Shopify theme sections |
+| WordPress | PHP, WordPress APIs and theme/plugin customization |
+| Database | MySQL |
+| Ecommerce | WooCommerce, Shopify |
+| CMS and builders | WordPress, Elementor, Shopify page builders |
+| SEO | Technical SEO, on-page SEO, keyword research, semantic SEO |
+| Development workflow | Git, GitHub, AI-assisted and agentic coding workflows |
+
+I have been strengthening my foundations in **vanilla PHP and MySQL** and progressing toward more structured application development.
+
+### Current Learning Direction
+
+- PHP fundamentals and practical backend development
+- Laravel
+- Vue.js
+- WordPress theme development from the fundamentals
+- WordPress hooks, template hierarchy, custom post types, and AJAX
+- WooCommerce customization
+- JavaScript and modern frontend workflows
+- More advanced agentic coding practices
+
+I prefer to understand the underlying concepts and how the code works, rather than simply copy and paste solutions.
+
+## Selected Project Experience
+
+The following are examples of projects and implementation types I have worked on. They illustrate the range of my development experience; they are not intended to imply that every project used the same technology stack.
+
+### WordPress Projects
+
+- **SBT Engineering (Texas):** Figma-to-WordPress implementation using Elementor Pro.
+- **Auge4 (Austria):** Multilingual website implementation based on a Figma design, using Elementor Pro and WPML.
+- **Jannat Fashion:** Ecommerce website using WoodMart and Elementor.
+- **SEO / Travel / Visa website:** Elementor implementation with ACF and custom post type functionality.
+- **Tiny Colorists:** AI-assisted website-to-Elementor implementation, including work with custom plugins.
+- **SEO Linker (Norway):** WoodMart and Elementor implementation, including an Ahrefs API plugin and signup-restriction functionality.
+- **Seaworld BD:** WordPress and Elementor troubleshooting and support work.
+
+### Shopify Projects and Client Work
+
+My Shopify experience includes custom Shopify website development, theme customization, reusable sections, and client-specific storefront implementations. Examples of brands, stores, and project contexts I have worked with include:
+
+- HT Bazar
+- GoxoBD
+- DiagramLifestyle
+- Zuqo
+- North Reads Bags — custom work involving the Dawn theme, Liquid, and CSS
+- Toolbox Widget Shopify Store VR
+- Agency and client work involving custom Shopify sections and storefront requirements
+
+### Agency and Professional Experience
+
+- **Wpify360:** Shopify development work involving custom Shopify websites, sections, and client-specific coding tasks.
+- **Marketorr:** Remote Shopify development work.
+- **Prep Bangladesh:** WordPress and Shopify website development.
+- Additional agency and client projects across WordPress, Shopify, ecommerce, and website support.
+
+## Experience and Work Highlights
+
+- **6+ years** of combined experience across web development and related digital projects.
+- Around **5 years of WordPress website-building experience**.
+- Around **2 years of Shopify development experience**.
+- Experience building and supporting websites for **30+ clients** and contributing to **60+ websites**.
+- Experience working with agency teams, remote projects, and direct client requirements.
+- Practical experience translating designs and business requirements into functioning websites.
+- A growing focus on connecting web development with SEO and organic growth.
+
+## My Approach to Work
+
+1. **Understanding the requirement:** Clarifying the purpose, audience, design, and functional needs before implementation.
+2. **Choosing a practical solution:** Using the right theme, builder, plugin, custom code, or integration for the task.
+3. **Building with care:** Paying attention to responsiveness, usability, maintainability, and implementation details.
+4. **Testing and troubleshooting:** Checking the result, investigating issues, and refining the implementation.
+5. **Considering organic visibility:** Keeping technical SEO, content structure, and search accessibility in mind.
+6. **Using AI thoughtfully:** Applying AI and agentic tools to improve efficiency while reviewing and understanding the output.
+
+## Professional Positioning
+
+- WordPress Developer
+- Shopify Theme Developer
+- SEO-Focused Web Developer
+- Organic Marketing and Web Development Professional
+- AI-Assisted / Agentic Coding Practitioner
+
+My current direction is to bring these disciplines together: building websites, improving their technical foundations, and helping them become more visible through organic search.
+
+## Career Goals
+
+- Becoming stronger in advanced WordPress development and support engineering
+- Building custom WordPress themes and plugins
+- Improving PHP, MySQL, Laravel, and Vue.js skills
+- Developing deeper Shopify theme-development capabilities
+- Expanding technical SEO and AI-search optimization knowledge
+- Building reliable workflows with agentic coding tools
+- Delivering websites that support measurable business and organic-growth goals
+
+## Short About Me
+
+I'm Ar Parvez, a web developer with 6+ years of experience across WordPress development, Shopify theme development, and digital projects. I build and customize websites, ecommerce stores, and custom features using WordPress, Elementor, PHP, Shopify Liquid, JavaScript, and modern web technologies.
+
+Alongside development, I focus on SEO and organic marketing — improving website structure, technical performance, content relevance, and search visibility. I'm also exploring agentic coding and AI-assisted development to make complex workflows more efficient while keeping code quality and practical problem-solving at the center.
+
+My goal is to combine **web development, organic growth, and AI-powered workflows** to build better digital experiences.
+
+## Online Presence
+
+- [Portfolio](https://arparvez.vercel.app/)
+- [About page for humans](https://arparvez.vercel.app/llm/)
+- [GitHub](https://github.com/arparvezz)
+- [LinkedIn](https://www.linkedin.com/in/arparvez/)
+- [X / Twitter](https://x.com/Arparvez1)
