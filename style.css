@@ -1869,3 +1869,26 @@ h3, h4,
   .hero-audience { margin-top: 8px; }
   .promise-list { margin-top: 40px; gap: 12px; }
 }
+
+/* ============================================
+   Skills and expertise
+   ============================================ */
+.skill-groups { display: flex; flex-direction: column; gap: 44px; }
+.skill-group h3 { font-size: 20px; line-height: 30px; letter-spacing: -0.2px; font-weight: 600; color: var(--text-heading); margin-bottom: 16px; }
+.skill-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.skill-item { display: flex; align-items: center; gap: 16px; padding: 16px 18px; background: var(--bg-secondary); border: 1px solid var(--line); border-radius: var(--radius); color: var(--text-secondary); font-size: 15px; line-height: 21px; transition: var(--transition); }
+.skill-item:hover { background: var(--white); box-shadow: var(--shadow); }
+.skill-item strong { display: block; font-size: 17px; line-height: 24px; color: var(--text-heading); }
+.skill-icon { flex: none; width: 52px; height: 52px; display: inline-flex; align-items: center; justify-content: center; background: var(--white); border: 1px solid var(--line); border-radius: 12px; color: var(--text-heading); }
+@media (max-width: 1023px) { .skill-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 767px) {
+  .skill-groups { gap: 32px; }
+  .skill-grid { gap: 10px; }
+  .skill-item { flex-direction: column; align-items: flex-start; gap: 12px; padding: 16px 14px; }
+}
+
+/* Seven menu items: keep them on one line on small laptops */
+.nav-links li a { white-space: nowrap; }
+@media (min-width: 1096px) and (max-width: 1279px) {
+  .nav-number { display: none; }
+}
