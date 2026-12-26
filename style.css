@@ -1896,3 +1896,7 @@ h3, h4,
 @media (min-width: 1024px) {
   .who-card { display: grid; grid-template-rows: subgrid; grid-row: span 5; row-gap: 0; justify-items: start; align-content: start; }
 }
+
+/* Link to the full project gallery */
+.projects-more { display: flex; justify-content: center; margin: 56px 0 72px; }
+@media (max-width: 767px) { .projects-more { margin: 40px 0 56px; } }
