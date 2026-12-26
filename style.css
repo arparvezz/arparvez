@@ -1892,3 +1892,7 @@ h3, h4,
 @media (min-width: 1096px) and (max-width: 1279px) {
   .nav-number { display: none; }
 }
+/* Audience cards: start all three lists at the same height */
+@media (min-width: 1024px) {
+  .who-card { display: grid; grid-template-rows: subgrid; grid-row: span 5; row-gap: 0; justify-items: start; align-content: start; }
+}
