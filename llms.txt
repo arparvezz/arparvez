@@ -168,7 +168,6 @@ The following are examples of projects and implementation types I have worked on
 
 - **SBT Engineering (Texas):** Figma-to-WordPress implementation using Elementor Pro.
 - **Auge4 (Austria):** Multilingual website implementation based on a Figma design, using Elementor Pro and WPML.
-- **Jannat Fashion:** Ecommerce website using WoodMart and Elementor.
 - **SEO / Travel / Visa website:** Elementor implementation with ACF and custom post type functionality.
 - **Tiny Colorists:** AI-assisted website-to-Elementor implementation, including work with custom plugins.
 - **Seaworld BD:** WordPress and Elementor troubleshooting and support work.
@@ -177,6 +176,7 @@ The following are examples of projects and implementation types I have worked on
 
 My Shopify experience includes custom Shopify website development, theme customization, reusable sections, and client-specific storefront implementations. Examples of brands, stores, and project contexts I have worked with include:
 
+- **Naturel Mate** ([naturelmate.com](https://naturelmate.com/)) — women's activewear store running on a custom Shopify theme I developed
 - HT Bazar
 - GoxoBD
 - DiagramLifestyle
